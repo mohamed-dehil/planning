@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planning Grande Mere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contener">
+<h1>Planning de soutien</h1>
+    </div>
+    <div class="carte" id="authcard">
+<h2>Connexion</h2>
+<label>Email</label>
+<input id="email" type="email" placeholder="nomdefamille@gmail.com">
+<label>Mote de passe</label>
+<input id="password" type="password" placeholder="••••••••">
+<button id="btnlogin">Se connecter</button>
+<button id="btnsignup" class="secondary"> Sinscrire </button>
+<p id="authMsg" class="msg"></p>
+    </div>
+
+
+<div id="app" class="hidden"> 
+    <div class="card" >
+        <div class="row">
+            <h2>Ajouter un soutien</h2>
+            <button id="btnLogout" class="secondary">Se Deconncter</button>
+        </div>
+<label >Date</label>
+<input type="date" id="date" required>
+<label >Time</label>
+<input type="time" id="started" required>
+<label>Fin
+</label>
+<input type="time" id="end" required>
+<label >Qui ?</label>
+<input type="text" id="personne" placeholder="Ex: Omar" required >
+<label>Notes</label>
+<input type="text" id="Notes" placeholder="apporter medicament">
+<button id="btnAdd">Ajouter</button>
+<p is="msg" class="msg"></p>
+</div>
+<div class="card">
+<h2>Creneaux</h2>
+<ul id="liste" class="liste"></ul>
+</div>
+</div>
+</div>
+
+
+
+<script src="https://tozxrsnemovzgusaukvb.supabase.co"></script>
+<script src="app.js"></script>
+</body>
+</html>
